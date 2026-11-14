@@ -2,7 +2,7 @@
 
 Hi, I'm Breno. I developed conversational AI agents for customer support and built Python and FastAPI services that connect conversations to CRM systems and track message delivery.
 
-![Backend and automation. APIs, integrations, and Android tools.](github-assets/banner.png)
+![Backend and automation. APIs, integrations, and Android tools.](github-assets/banner-en.png)
 
 I use AI agents when I develop software, too. When a bug comes up, they help me think through possible causes. Then I check the code and run tests to see what holds up. I also use them to review my changes before publishing.
 
