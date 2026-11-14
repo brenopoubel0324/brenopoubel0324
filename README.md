@@ -1,32 +1,32 @@
 # Breno Poubel
 
-![Backend e automação. APIs, integrações e ferramentas Android.](github-assets/banner.png)
+Hi, I'm Breno. I developed conversational AI agents for customer support and built Python and FastAPI services that connect conversations to CRM systems and track message delivery.
 
-Oi, sou o Breno. Na T3A, ajudei a criar agentes de IA conversacional para atendimento pelo WhatsApp. Trabalhei no backend em Python e FastAPI, levando as conversas ao CRM e acompanhando a entrega das mensagens.
+![Backend and automation. APIs, integrations, and Android tools.](github-assets/banner.png)
 
-Quando encontro um bug, também uso agentes de IA para levantar hipóteses. Aí volto ao código e aos testes para ver o que faz sentido. Antes de publicar uma mudança, uso esse mesmo apoio para revisar o que fiz.
+I use AI agents when I develop software, too. When a bug comes up, they help me think through possible causes. Then I check the code and run tests to see what holds up. I also use them to review my changes before publishing.
 
-Por aqui você vai encontrar meus projetos de Android e Wear OS. Fiz o Media Actions para controlar a música pelas Rotinas Samsung.
+Most of my side projects start with something I want my phone or watch to do. I built Media Actions so I could control my music through Samsung Routines.
 
-## Projetos em destaque
+## Featured projects
 
-**[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-samsung-routines)** adiciona controles de reprodução às Rotinas Samsung, widgets no Android e atalhos no Wear OS. [Versão estável para celular](https://github.com/brenopoubel0324/media-actions-for-samsung-routines/releases/tag/v0.34).
+**[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-samsung-routines)** adds playback controls to Samsung Routines, along with Android widgets and Wear OS shortcuts. [Stable phone release](https://github.com/brenopoubel0324/media-actions-for-samsung-routines/releases/tag/v0.36).
 
-**[WatchReserve](https://github.com/brenopoubel0324/WatchReserve)** reúne atalhos para ajustes de economia no Galaxy Watch. O README registra o que foi validado no Watch8 e os limites por firmware. [Prévia técnica](https://github.com/brenopoubel0324/WatchReserve/releases/tag/v0.2.2).
+**[WatchReserve](https://github.com/brenopoubel0324/WatchReserve)** puts battery-saving shortcuts within reach on a Galaxy Watch. The project documents what I tested on the Watch8 and where support depends on firmware. [Technical preview](https://github.com/brenopoubel0324/WatchReserve/releases/tag/v0.2.2).
 
-**[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** abre buscas reconhecidas do Samsung Finder no app Google e encaminha os outros links que recebe ao navegador escolhido. [Versão candidata](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5).
+**[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** opens supported Samsung Finder searches in the Google app and sends other links to the browser you choose. [Release candidate](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5).
 
 <details>
-<summary>Ver imagens dos projetos</summary>
+<summary>See the apps in action</summary>
 
-**Media Actions for Routines** · Prévia gráfica do widget Android
+**Media Actions for Routines** · Android widget design preview
 
-![Comparação do widget de reprodução em três alturas](github-assets/media-actions.png)
+![Playback widget design at three heights](github-assets/media-actions.png)
 
-**WatchReserve**
+**WatchReserve** · Wear OS emulator screenshot
 
-<img src="github-assets/watchreserve.png" width="220" alt="Tela de economia do WatchReserve em um emulador Wear OS">
+<img src="github-assets/watchreserve.png" width="220" alt="WatchReserve battery-saving screen in a Wear OS emulator">
 
-Captura do emulador com o atalho ainda sem validação. Os testes no Watch8 estão no [README do WatchReserve](https://github.com/brenopoubel0324/WatchReserve#watchreserve).
+This screenshot shows the shortcut in an emulator. See the [WatchReserve README](https://github.com/brenopoubel0324/WatchReserve#watchreserve) for the tests on actual Watch8 hardware.
 
 </details>
