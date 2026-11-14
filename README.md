@@ -4,9 +4,9 @@ Hi, I'm Breno. I developed conversational AI agents for customer support and bui
 
 ![Backend and automation. APIs, integrations, and Android tools.](github-assets/banner-en.png)
 
-I use AI agents when I develop software, too. When a bug comes up, they help me think through possible causes. Then I check the code and run tests to see what holds up. I also use them to review my changes before publishing.
+Before I retry a failed operation, I want to know what the first attempt may already have changed. That question comes up in integrations, background jobs, and any feature that has to pick up after an interruption. I want the interface to make that distinction clear, too, so people know whether to wait or try again.
 
-Most of my side projects start with something I want my phone or watch to do. I built Media Actions so I could control my music through Samsung Routines.
+Outside work, I build tools around things I notice in my own routines. That might mean automating something I keep doing by hand or trying an idea for a phone or watch. I use what I build to see which ideas fit into my day and which still need work.
 
 ## Featured projects
 
