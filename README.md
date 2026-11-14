@@ -12,7 +12,7 @@ Outside work, I build tools around things I notice in my own routines. That migh
 
 **[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-routines-app)** adds playback controls to Samsung Routines, along with Android widgets and Wear OS shortcuts. [Stable phone release](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/v0.36).
 
-**[WatchReserve](https://github.com/brenopoubel0324/WatchReserve)** puts battery-saving shortcuts within reach on a Galaxy Watch. The project documents what I tested on the Watch8 and where support depends on firmware. [Technical preview](https://github.com/brenopoubel0324/WatchReserve/releases/tag/v0.2.2).
+**[WatchReserve](https://github.com/brenopoubel0324/watchreserve-app)** puts battery-saving shortcuts within reach on a Galaxy Watch. The project documents what I tested on the Watch8 and where support depends on firmware. [Technical preview](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2).
 
 **[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** opens supported Samsung Finder searches in the Google app and sends other links to the browser you choose. [Release candidate](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5).
 
@@ -27,6 +27,6 @@ Outside work, I build tools around things I notice in my own routines. That migh
 
 <img src="github-assets/watchreserve.png" width="220" alt="WatchReserve battery-saving screen in a Wear OS emulator">
 
-This screenshot shows the shortcut in an emulator. See the [WatchReserve README](https://github.com/brenopoubel0324/WatchReserve#watchreserve) for the tests on actual Watch8 hardware.
+This screenshot shows the shortcut in an emulator. See the [WatchReserve compatibility notes](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md) for the tests on actual Watch8 hardware.
 
 </details>
