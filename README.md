@@ -10,7 +10,7 @@ Most of my side projects start with something I want my phone or watch to do. I 
 
 ## Featured projects
 
-**[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-samsung-routines)** adds playback controls to Samsung Routines, along with Android widgets and Wear OS shortcuts. [Stable phone release](https://github.com/brenopoubel0324/media-actions-for-samsung-routines/releases/tag/v0.36).
+**[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-routines-app)** adds playback controls to Samsung Routines, along with Android widgets and Wear OS shortcuts. [Stable phone release](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/v0.36).
 
 **[WatchReserve](https://github.com/brenopoubel0324/WatchReserve)** puts battery-saving shortcuts within reach on a Galaxy Watch. The project documents what I tested on the Watch8 and where support depends on firmware. [Technical preview](https://github.com/brenopoubel0324/WatchReserve/releases/tag/v0.2.2).
 
