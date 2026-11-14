@@ -2,7 +2,11 @@
 
 ![Backend e automação. APIs, integrações e ferramentas Android.](github-assets/banner.png)
 
-Trabalho com **backend e automação**. Já desenvolvi APIs com Python, FastAPI e PostgreSQL e integrei fluxos de mensageria a um CRM. Em Kotlin, crio ferramentas para Android e Wear OS e documento os limites que encontro em testes de compatibilidade.
+Oi, sou o Breno. Na T3A, ajudei a criar agentes de IA conversacional para atendimento pelo WhatsApp. Trabalhei no backend em Python e FastAPI, levando as conversas ao CRM e acompanhando a entrega das mensagens.
+
+Quando encontro um bug, também uso agentes de IA para levantar hipóteses. Aí volto ao código e aos testes para ver o que faz sentido. Antes de publicar uma mudança, uso esse mesmo apoio para revisar o que fiz.
+
+Por aqui você vai encontrar meus projetos de Android e Wear OS. Fiz o Media Actions para controlar a música pelas Rotinas Samsung.
 
 ## Projetos em destaque
 
