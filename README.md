@@ -10,6 +10,8 @@ Outside work, I build tools around things I notice in my own routines. That migh
 
 ## Featured projects
 
+**[Agent Engineering Playbook](https://github.com/brenopoubel0324/agent-engineering-playbook)** shows how I review changes made with AI agents. In the [runnable Python example](https://github.com/brenopoubel0324/agent-engineering-playbook/tree/main/demo), two checks passed, but one ran against an older build. The reviewer has to decide what to test again.
+
 **[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-routines-app)** adds playback controls to Samsung Routines, along with Android widgets and Wear OS shortcuts. [Stable phone release](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/v0.36).
 
 **[WatchReserve](https://github.com/brenopoubel0324/watchreserve-app)** puts battery-saving shortcuts within reach on a Galaxy Watch. The project documents what I tested on the Watch8 and where support depends on firmware. [Technical preview](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2).
