@@ -8,6 +8,8 @@ I developed conversational AI agents for customer support. I built backend servi
 
 ![Backend and automation. APIs, integrations, and Android tools.](github-assets/banner-en.png)
 
+[Engineering decisions](#engineering-decisions-in-my-personal-projects) · [Featured projects](#featured-projects) · [Atlas and Talos](#android-systems-and-device-engineering) · [App previews](#app-previews)
+
 ## Engineering decisions in my personal projects
 
 I decide what to build and how to tell whether it works. When I use AI agents, I [split implementation and review](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md), check the results and decide what to release. My [field notes](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/field-notes.md) show what happens when a passing test belongs to an older build.
@@ -43,11 +45,38 @@ Other work includes a [PowerShell guide for planning disk space before Android b
 
 ## Android systems and device engineering
 
-**[Atlas Control](https://github.com/brenopoubel0324/atlas-control-app)** · What happens if access drops during a batch operation? I designed the app manager to distinguish pending, confirmed and uncertain outcomes. [See the four UI states](https://github.com/brenopoubel0324/atlas-control-app#one-action-four-states) with simulated apps.
+I build and maintain two Android apps in private repositories, **AtlasControl** and **TalosBatteryControl**. Both deal with a problem I also encountered in backend integrations. When a request goes through but confirmation never arrives, what should the user do next?
 
-**[Talos Battery Control](https://github.com/brenopoubel0324/TalosBatteryControl-Releases)** · I separate battery readings from charging controls that depend on Samsung firmware and permissions. [Explore the dashboard](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#reading-the-dashboard) and the limits of emulator testing.
+### [Atlas Control](https://github.com/brenopoubel0324/atlas-control-app) · Managing apps in batches
 
-Both apps are in development. These public pages document design and testing. Their application code stays private.
+Imagine freezing ten apps and losing access halfway through. Retrying all ten could repeat successful work. I designed the Freezer screen to show which apps need another check.
+
+[![Atlas Freezer showing ready, pending, frozen and needs review states](github-assets/atlas-states.png)](https://github.com/brenopoubel0324/atlas-control-app#one-action-four-states)
+
+*Android development preview with fictional apps. The last panel shows an alternative outcome.*
+
+**How I test it.** I use simulated states to review what a user sees when access drops. A device test has a different job. It needs to confirm the target app changed state and can be restored.
+
+[Explore search and dark mode](https://github.com/brenopoubel0324/atlas-control-app#finding-an-app) · [Try a similar retry decision in the browser](https://brenopoubel0324.github.io/agent-engineering-playbook/)
+
+### [Talos Battery Control](https://github.com/brenopoubel0324/TalosBatteryControl-Releases) · Charging on Samsung Galaxy devices
+
+A user taps **Pause**, but the battery is still receiving power. I designed Talos to show both facts together so the user can see what the phone is doing while the request is pending.
+
+<p>
+  <a href="https://github.com/brenopoubel0324/TalosBatteryControl-Releases#charging-and-pause-requests"><img src="github-assets/talos-charging.png" width="32%" alt="Talos in English showing charging allowed"></a>
+  <a href="https://github.com/brenopoubel0324/TalosBatteryControl-Releases#charging-and-pause-requests"><img src="github-assets/talos-pause.png" width="32%" alt="Talos in Portuguese showing a pending pause and positive battery power"></a>
+</p>
+
+*Two independent Android previews with simulated readings. The dark screen shows the pending request.*
+
+**What depends on hardware.** A phone may report temperature and power even when its firmware or permissions limit charging controls. I check wired and wireless behavior separately.
+
+[Explore thermal settings on a tablet](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#finding-a-thermal-setting-on-a-tablet) · [Check compatibility and test builds](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#compatibility)
+
+### Making test evidence easier to keep
+
+Android UI tests can produce identical images in Debug and Release. I built a Python tool that stores matching files once and records every original path and SHA-256 digest. In a local replay of two Talos CI runs, I restored **4,055 files** and verified their contents. The combined ZIP size fell from **142.8 to 79.4 MiB**. That measures archive size on this sample. Actual storage usage also depends on how long each copy is kept.
 
 ## App previews
 
