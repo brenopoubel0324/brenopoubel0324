@@ -41,6 +41,14 @@ I decide what to build and how to tell whether it works. When I use AI agents, I
 
 Other work includes a [PowerShell guide for planning disk space before Android builds](https://github.com/brenopoubel0324/windows-disk-space-playbook) and a [shared JVM and Android library for voluntary support links](https://github.com/brenopoubel0324/apoio-apps).
 
+## Android systems and device engineering
+
+**[Atlas Control](https://github.com/brenopoubel0324/atlas-control-app)** · What happens if access drops during a batch operation? I designed the app manager to distinguish pending, confirmed and uncertain outcomes. [See the four UI states](https://github.com/brenopoubel0324/atlas-control-app#one-action-four-states) with simulated apps.
+
+**[Talos Battery Control](https://github.com/brenopoubel0324/TalosBatteryControl-Releases)** · I separate battery readings from charging controls that depend on Samsung firmware and permissions. [Explore the dashboard](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#reading-the-dashboard) and the limits of emulator testing.
+
+Both apps are in development. These public pages document design and testing. Their application code stays private.
+
 ## App previews
 
 **Media Actions for Routines** · Android widget design preview
