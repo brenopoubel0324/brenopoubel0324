@@ -19,6 +19,12 @@ I decide what to build and how to tell whether it works. When I use AI agents, I
 | What happens when Android can’t open a Google search? | [See the Kotlin tests for preserving the original URL](https://github.com/brenopoubel0324/finder-to-google/blob/main/app/src/test/java/br/com/findertogoogle/routing/LinkRouterIntegrationTest.kt) |
 | Which watch features worked on real hardware? | [Check the Watch8 compatibility notes](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md) |
 
+### Three decisions from real projects
+
+- [Recovering a timed-out request](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#agent-handoffs) · How I coordinate Codex and OpenCode, review results and compare model costs.
+- [Investigating Android battery drain](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#android-battery-diagnostics) · Why less time awake can still mean the same energy use.
+- [Scheduling builds on a busy laptop](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#build-scheduling) · When I reuse CI results and when I need a physical device.
+
 ## Featured projects
 
 **[Agent Engineering Playbook](https://github.com/brenopoubel0324/agent-engineering-playbook)** shows how I review changes made with AI agents. In the [runnable Python example](https://github.com/brenopoubel0324/agent-engineering-playbook/tree/main/demo), two checks passed, but one ran against an older build. The reviewer has to decide what to test again.
@@ -33,8 +39,7 @@ I decide what to build and how to tell whether it works. When I use AI agents, I
 
 Other work includes a [PowerShell guide for planning disk space before Android builds](https://github.com/brenopoubel0324/windows-disk-space-playbook) and a [shared JVM and Android library for voluntary support links](https://github.com/brenopoubel0324/apoio-apps).
 
-<details>
-<summary>See the apps in action</summary>
+## App previews
 
 **Media Actions for Routines** · Android widget design preview
 
@@ -45,5 +50,3 @@ Other work includes a [PowerShell guide for planning disk space before Android b
 <img src="github-assets/watchreserve.png" width="220" alt="WatchReserve battery-saving screen in a Wear OS emulator">
 
 This screenshot shows the shortcut in an emulator. See the [WatchReserve compatibility notes](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md) for the tests on actual Watch8 hardware.
-
-</details>
