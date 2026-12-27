@@ -22,8 +22,10 @@ I decide what to build and how to tell whether it works. When I use AI agents, I
 ### Three decisions from real projects
 
 - [Recovering a timed-out request](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#agent-handoffs) · How I coordinate Codex and OpenCode, review results and compare model costs.
-- [Investigating Android battery drain](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#android-battery-diagnostics) · Why less time awake can still mean the same energy use.
+- [Investigating Android battery drain](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#android-battery-diagnostics) · Why a shorter wake lock alone can’t establish energy savings.
 - [Scheduling builds on a busy laptop](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#build-scheduling) · When I reuse CI results and when I need a physical device.
+
+[Run all three Python simulations offline](https://github.com/brenopoubel0324/agent-engineering-playbook/tree/main/demo#decision-simulations) · [Explore the agent workflow](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md#decision-flow)
 
 ## Featured projects
 
