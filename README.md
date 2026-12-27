@@ -1,12 +1,23 @@
 # Breno Poubel
 
-Hi, I'm Breno. I developed conversational AI agents for customer support and built Python and FastAPI services that connect conversations to CRM systems and track message delivery.
+I developed conversational AI agents for customer support. I built backend services in Python and FastAPI to connect WhatsApp conversations to CRM systems and track message delivery.
+
+**If a request times out, is it safe to retry?** That question got me interested in how to verify what a system actually did.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/) about backend development, applied AI or automation.
 
 ![Backend and automation. APIs, integrations, and Android tools.](github-assets/banner-en.png)
 
-Before I retry a failed operation, I want to know what the first attempt may already have changed. That question comes up in integrations, background jobs, and any feature that has to pick up after an interruption. I want the interface to make that distinction clear, too, so people know whether to wait or try again.
+## Engineering decisions in my personal projects
 
-Outside work, I build tools around things I notice in my own routines. That might mean automating something I keep doing by hand or trying an idea for a phone or watch. I use what I build to see which ideas fit into my day and which still need work.
+I decide what to build and how to tell whether it works. When I use AI agents, I [split implementation and review](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md), check the results and decide what to release. My [field notes](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/field-notes.md) show what happens when a passing test belongs to an older build.
+
+| Question | Evidence |
+| --- | --- |
+| Can an agent tell when a passing report is insufficient? | [Compare three review cases](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/evaluations.md) |
+| Can a Python tool inventory files without changing them? | [Read the storage tests](https://github.com/brenopoubel0324/android-storage-organizer/blob/main/tests/test_preparar_android.py) |
+| What happens when Android can’t open a Google search? | [See the Kotlin tests for preserving the original URL](https://github.com/brenopoubel0324/finder-to-google/blob/main/app/src/test/java/br/com/findertogoogle/routing/LinkRouterIntegrationTest.kt) |
+| Which watch features worked on real hardware? | [Check the Watch8 compatibility notes](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md) |
 
 ## Featured projects
 
@@ -19,6 +30,8 @@ Outside work, I build tools around things I notice in my own routines. That migh
 **[Android ADB QoL](https://github.com/brenopoubel0324/android-adb-qol)** shows how I guide AI agents through everyday Android tasks over ADB. The [home screen guide](https://github.com/brenopoubel0324/android-adb-qol/blob/main/app-drawer/README.md) walks through organizing apps, checking the result and undoing changes. The guides are in Portuguese.
 
 **[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** opens supported Samsung Finder searches in the Google app and sends other links to the browser you choose. [Release candidate](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5).
+
+Other work includes a [PowerShell guide for planning disk space before Android builds](https://github.com/brenopoubel0324/windows-disk-space-playbook) and a [shared JVM and Android library for voluntary support links](https://github.com/brenopoubel0324/apoio-apps).
 
 <details>
 <summary>See the apps in action</summary>
