@@ -18,6 +18,8 @@ Outside work, I build tools around things I notice in my own routines. That migh
 
 **[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** opens supported Samsung Finder searches in the Google app and sends other links to the browser you choose. [Release candidate](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5).
 
+**[Android ADB QoL](https://github.com/brenopoubel0324/android-adb-qol)** shows how I guide AI agents through everyday Android tasks over ADB. The [home screen guide](https://github.com/brenopoubel0324/android-adb-qol/blob/main/app-drawer/README.md) walks through organizing apps, checking the result and undoing changes. The guides are in Portuguese.
+
 <details>
 <summary>See the apps in action</summary>
 
