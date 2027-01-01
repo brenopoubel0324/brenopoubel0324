@@ -1,61 +1,69 @@
-# ![Breno Poubel — Backend, applied AI and Android](github-assets/breno-poubel.png)
+![Breno Poubel. Software engineering and applied AI for Windows, Android and Wear OS.](art/banner.png)
 
-I build backend services, conversational AI agents and integrations for business operations.
+I built Python and FastAPI services that connected WhatsApp conversations to CRM systems and tracked message delivery. I also worked directly with customers implementing B2B SaaS.
 
-I used Python and FastAPI to connect WhatsApp conversations to CRM systems and track message delivery. I also worked directly with customers during B2B SaaS implementation.
-
-**[Try the Decision Lab](https://brenopoubel0324.github.io/agent-engineering-playbook/)** · [Python code](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/decisions.py) · [Tests](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/tests/test_decisions.py) · [LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/)
+**[Try the Decision Lab](https://brenopoubel0324.github.io/agent-engineering-playbook/)** · [Apps](#independent-apps) · [Code and tests](#code-and-tests) · [Experiments](#experimental-lab) · [LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/)
 
 ## When an agent replies late
 
-A request times out after five seconds. A second later, the original reply arrives. Would you send the request again?
+A request times out after five seconds. The reply arrives a second later. Should the agent send the request again?
 
-[![The original reply arrives at six seconds and is recovered for review without a second send](github-assets/recovery.png)](https://brenopoubel0324.github.io/agent-engineering-playbook/)
+![After a five-second timeout, the reply arrives at six seconds. The agent recovers one result without sending again.](art/flow.png)
 
-In this independent simulation, the first attempt stays pending. A duplicate reply leaves one result. Conflicting replies require a decision. *All data is synthetic.*
+The simulation matches the late reply to the original request and keeps one result for review. [Change the outcome](https://brenopoubel0324.github.io/agent-engineering-playbook/) · [Python](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/decisions.py) · [Tests](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/tests/test_decisions.py)
 
-## How I review AI-assisted work
+## Independent apps
 
-A test passed, but it ran on an older build. What still needs checking? [Compare three reviews](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/evaluations.md) · [See how I split the work](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md)
+[Windows](#windows) · [Android](#android) · [Wear OS](#wear-os)
 
-## Android products
+### Windows
 
-I build Android apps that help people check whether a requested change took effect.
+**[DiskMargin](https://github.com/brenopoubel0324/windows-disk-space-playbook/tree/9db7d5e45d48696f49dac0342152a877855f1326/diskmargin)** · Desktop preview. Track free space, archive changed blocks to an Android tablet and verify files on restore. Recovery requires the local catalog and Windows user profile.
 
-[![Talos Battery Control shows a pending pause while the battery still receives about 7.8 W](github-assets/talos-request.png)](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#charging-and-pause-requests)
+![DiskMargin sample data for May 1–8. May 4 has no reading. May 8 has 85.45 GiB free.](art/disk.png)
 
-*Talos development preview with simulated readings.*
+*Illustrated SSD history. The dash on May 4 marks a missing reading.*
 
-In [Talos Battery Control](https://github.com/brenopoubel0324/TalosBatteryControl-Releases), tapping **Pause** records a request. A separate reading shows whether the battery is still charging. Some Galaxy devices can report power even when charging controls are unavailable. [Check device compatibility](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#compatibility).
+**Adaptive Eye Comfort Shield** · Private alpha. Schedule warmer screen colors and restore the original display. No public installer yet.
 
-**[Atlas Control](https://github.com/brenopoubel0324/atlas-control-app)** faces a similar problem. Imagine freezing ten apps and losing access halfway through. Retrying all ten could repeat successful work. I designed the Freezer screen to show which apps still need a check.
+### Android
 
-[![Atlas Freezer showing ready, pending, frozen and needs review states](github-assets/atlas-states.png)](https://github.com/brenopoubel0324/atlas-control-app#one-action-four-states)
+![Media Actions playback widget. Simulations show Talos charging at about 7.8 W and the Atlas Freezer feature.](art/android.png)
 
-*Development preview with fictional apps. The last panel shows an alternative outcome.*
+*Widget preview · Talos and Atlas simulations.*
 
-## Code you can inspect
+- **[Media Actions](https://github.com/brenopoubel0324/media-actions-for-routines-app)** · Control playback from Samsung Routines or widgets. [Stable release](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/v0.36).
+- **Talos Battery Control** · Check whether charging actually paused. [Compatibility and test builds](https://github.com/brenopoubel0324/TalosBatteryControl-Releases).
+- **Atlas Control** · See which apps need review after an interrupted batch. [Design walkthrough](https://github.com/brenopoubel0324/atlas-control-app).
+- **[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** · Route supported searches and preserve the original URL. [Release candidate](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5) · [Kotlin tests](https://github.com/brenopoubel0324/finder-to-google/blob/main/app/src/test/java/br/com/findertogoogle/routing/LinkRouterIntegrationTest.kt).
 
-**[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** preserves the original URL when the Google app is unavailable. [See the Kotlin routing tests](https://github.com/brenopoubel0324/finder-to-google/blob/main/app/src/test/java/br/com/findertogoogle/routing/LinkRouterIntegrationTest.kt).
+### Wear OS
 
-**[Android Storage Organizer](https://github.com/brenopoubel0324/android-storage-organizer)** uses Python to inventory files before preparing changes. [Read the inventory tests](https://github.com/brenopoubel0324/android-storage-organizer/blob/main/tests/test_preparar_android.py).
+**[WatchReserve](https://github.com/brenopoubel0324/watchreserve-app)** · Open Samsung’s Watch only confirmation from your wrist. [Test build](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2) · [Watch8 results](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md).
 
-## Apps for phones and watches
+<p align="center"><img src="art/watchreserve.png" width="145" alt="WatchReserve in a Wear OS emulator showing the Watch only shortcut."><br><em>WatchReserve · Emulator capture</em></p>
 
-**[Media Actions for Routines](https://github.com/brenopoubel0324/media-actions-for-routines-app)** adds playback controls to Samsung Routines, Android widgets and Wear OS shortcuts. [Stable phone release](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/v0.36).
+[Media Actions for Wear OS](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/wear-v0.9-experimental) is an experimental companion.
 
-[![Media Actions widget design preview at three heights](github-assets/media-actions.png)](https://github.com/brenopoubel0324/media-actions-for-routines-app)
+## Code and tests
 
-**[WatchReserve](https://github.com/brenopoubel0324/watchreserve-app)** puts battery-saving shortcuts within reach on a Galaxy Watch. [Watch8 test notes](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md) · [Technical preview](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2)
+**[Agent Engineering Playbook](https://github.com/brenopoubel0324/agent-engineering-playbook)** · A test passed on an older build. Can we reuse the result? [Compare three reviews](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/evaluations.md) · [Decision flow](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md).
 
-<img src="github-assets/watchreserve.png" width="220" alt="WatchReserve battery-saving screen in a Wear OS emulator">
+**Keeping test evidence.** I wrote a Python tool to store identical test images once. In a replay of two Talos CI runs, I restored **4,055 files** and verified their hashes. Combined ZIP size fell from **142.8 to 79.4 MiB** in that sample.
 
-*Wear OS emulator screenshot. The Watch8 test notes cover physical hardware.*
+**DiskMargin** · [C# storage logic](https://github.com/brenopoubel0324/windows-disk-space-playbook/tree/9db7d5e45d48696f49dac0342152a877855f1326/diskmargin/Core) · [Archive and recovery tests](https://github.com/brenopoubel0324/windows-disk-space-playbook/tree/9db7d5e45d48696f49dac0342152a877855f1326/diskmargin/Tests).
 
-## Keeping test evidence
+## Tools and libraries
 
-I built a Python tool to store identical test images once and record each original path and SHA-256 digest. In a local replay of two Talos CI runs, I restored **4,055 files** and verified their hashes. Combined ZIP size fell from **142.8 to 79.4 MiB** in this sample.
+- [Windows Disk Space Playbook](https://github.com/brenopoubel0324/windows-disk-space-playbook) · Check build capacity with PowerShell.
+- [Android Storage Organizer](https://github.com/brenopoubel0324/android-storage-organizer) · Inventory files with Python in Termux.
+- [Apoio Apps](https://github.com/brenopoubel0324/apoio-apps) · Filter optional support links by distribution channel.
+- [Android ADB QoL](https://github.com/brenopoubel0324/android-adb-qol) · Review device settings with an agent. Guides in Portuguese.
 
-## More work
+## Experimental lab
 
-[Android ADB guides in Portuguese](https://github.com/brenopoubel0324/android-adb-qol) · [How I review AI-assisted changes](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md) · [Engineering field notes](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/field-notes.md) · [LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/)
+[TabCapture Lab](https://github.com/brenopoubel0324/TabCapture-Lab) tests audio sources separately. Two-way call capture remains unverified. [WatchReserve Bridge](https://github.com/brenopoubel0324/WatchReserve-Bridge) adapts Shevery for round watch screens.
+
+**Private research.** Synapse runs inference across three processes on one machine. Multi-device execution remains unverified. Knowledge Engine turns reviewed excerpts into searchable notes.
+
+[Contact me on LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/) · [Engineering field notes](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/field-notes.md)
