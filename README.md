@@ -1,12 +1,26 @@
 # ![Breno Poubel — Backend, applied AI and Android](github-assets/breno-poubel.png)
 
-I built conversational AI agents for customer support and Python services that connected WhatsApp to CRM systems and tracked message delivery. In my Android apps, I keep coming back to one question.
+I build backend services, conversational AI agents and integrations for business operations.
 
-**How do you tell if a request actually worked?**
+I used Python and FastAPI to connect WhatsApp conversations to CRM systems and track message delivery. I also worked directly with customers during B2B SaaS implementation.
 
-**[Try the Decision Lab](https://brenopoubel0324.github.io/agent-engineering-playbook/)** · [Python code](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/decisions.py) · [LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/)
+**[Try the Decision Lab](https://brenopoubel0324.github.io/agent-engineering-playbook/)** · [Python code](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/decisions.py) · [Tests](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/tests/test_decisions.py) · [LinkedIn](https://www.linkedin.com/in/breno-poubel-20520021b/)
 
-## From a request to a result
+## When an agent replies late
+
+A request times out after five seconds. A second later, the original reply arrives. Would you send the request again?
+
+[![The original reply arrives at six seconds and is recovered for review without a second send](github-assets/recovery.png)](https://brenopoubel0324.github.io/agent-engineering-playbook/)
+
+In this independent simulation, the first attempt stays pending. A duplicate reply leaves one result. Conflicting replies require a decision. *All data is synthetic.*
+
+## How I review AI-assisted work
+
+A test passed, but it ran on an older build. What still needs checking? [Compare three reviews](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/evaluations.md) · [See how I split the work](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md)
+
+## Android products
+
+I build Android apps that help people check whether a requested change took effect.
 
 [![Talos Battery Control shows a pending pause while the battery still receives about 7.8 W](github-assets/talos-request.png)](https://github.com/brenopoubel0324/TalosBatteryControl-Releases#charging-and-pause-requests)
 
@@ -19,14 +33,6 @@ In [Talos Battery Control](https://github.com/brenopoubel0324/TalosBatteryContro
 [![Atlas Freezer showing ready, pending, frozen and needs review states](github-assets/atlas-states.png)](https://github.com/brenopoubel0324/atlas-control-app#one-action-four-states)
 
 *Development preview with fictional apps. The last panel shows an alternative outcome.*
-
-## When a reply arrives late
-
-A request times out after five seconds. A second later, the original reply arrives. Would you send the request again?
-
-[![The original reply arrives at six seconds and is recovered for review without a second send](github-assets/recovery.png)](https://brenopoubel0324.github.io/agent-engineering-playbook/)
-
-In this [Decision Lab simulation](https://brenopoubel0324.github.io/agent-engineering-playbook/), the first attempt stays pending. The Python example matches the reply to that attempt and keeps one result for review. [Run it offline](https://github.com/brenopoubel0324/agent-engineering-playbook/tree/main/demo#decision-simulations).
 
 ## Code you can inspect
 
