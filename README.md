@@ -33,7 +33,7 @@ The simulation matches the late reply to the original request and keeps one resu
 *Widget preview · Talos and Atlas simulations.*
 
 - **[Media Actions](https://github.com/brenopoubel0324/media-actions-for-routines-app)** · Control playback from Samsung Routines or widgets. [Stable release](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/v0.36).
-- **Talos Battery Control** · Check whether charging actually paused. [Compatibility and test builds](https://github.com/brenopoubel0324/TalosBatteryControl-Releases).
+- **Talos Battery Control** · Check whether charging actually paused. [Compatibility and screenshots](https://github.com/brenopoubel0324/TalosBatteryControl-Releases).
 - **Atlas Control** · See which apps need review after an interrupted batch. [Design walkthrough](https://github.com/brenopoubel0324/atlas-control-app).
 - **[Finder to Google](https://github.com/brenopoubel0324/finder-to-google)** · Route supported searches and preserve the original URL. [Release candidate](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5) · [Kotlin tests](https://github.com/brenopoubel0324/finder-to-google/blob/main/app/src/test/java/br/com/findertogoogle/routing/LinkRouterIntegrationTest.kt).
 
