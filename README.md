@@ -41,7 +41,7 @@ The simulation matches the late reply to the original request and keeps one resu
 
 **[WatchReserve](https://github.com/brenopoubel0324/watchreserve-app)** · Open Samsung’s Watch only confirmation from your wrist. [Test build](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2) · [Watch8 results](https://github.com/brenopoubel0324/watchreserve-app/blob/main/COMPATIBILITY.md).
 
-<p align="center"><img src="art/watchreserve.png" width="145" alt="WatchReserve in a Wear OS emulator showing the Watch only shortcut."><br><em>WatchReserve · Emulator capture</em></p>
+<p align="center"><img src="art/watchreserve-detail.svg" width="180" alt="WatchReserve in a Wear OS emulator showing the Watch only shortcut."><br><em>WatchReserve · Emulator detail. Shortcut tested separately on Galaxy Watch8.</em></p>
 
 [Media Actions for Wear OS](https://github.com/brenopoubel0324/media-actions-for-routines-app/releases/tag/wear-v0.9-experimental) is an experimental companion.
 
@@ -49,7 +49,7 @@ The simulation matches the late reply to the original request and keeps one resu
 
 **[Agent Engineering Playbook](https://github.com/brenopoubel0324/agent-engineering-playbook)** · A test passed on an older build. Can we reuse the result? [Compare three reviews](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/demo/evaluations.md) · [Decision flow](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/orchestration.md).
 
-**Keeping test evidence.** I wrote a Python tool to store identical test images once. In a replay of two Talos CI runs, I restored **4,055 files** and verified their hashes. Combined ZIP size fell from **142.8 to 79.4 MiB** in that sample.
+**Keeping test evidence.** I wrote a Python tool to store identical report files once per run. In a replay of two Talos CI runs, I restored **4,055 files** and verified their hashes. Combined ZIP size fell from **142.8 to 79.4 MiB** in that sample. [Method and results by run](test-evidence.md).
 
 **DiskMargin** · [C# storage logic](https://github.com/brenopoubel0324/windows-disk-space-playbook/tree/9db7d5e45d48696f49dac0342152a877855f1326/diskmargin/Core) · [Archive and recovery tests](https://github.com/brenopoubel0324/windows-disk-space-playbook/tree/9db7d5e45d48696f49dac0342152a877855f1326/diskmargin/Tests).
 
